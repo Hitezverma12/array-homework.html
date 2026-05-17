@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Object and Array Project</title>
+</head>
+
+<body>
+    <h2>Object & Array Output</h2>
+
+    <p id="objectOutput"></p>
+    <p id="arrayOutput"></p>
+    <p id="arrayMethods"></p>
+
+    <script>
+        // Creating an object for Tinu
+        let tinu = {
+            name: "Tinu",
+            age: 12,
+            hobby: "Drawing",
+            school: "Green Valley School"
+        };
+
+        // Creating an array of favourite colours
+        let favColours = ["Blue", "Purple", "Pink", "Yellow"];
+
+        // Printing object keys and values
+        let objectText = "Tinu's Information:<br>";
+        for (let key in tinu) {
+            objectText += key + ": " + tinu[key] + "<br>";
+        }
+        document.getElementById("objectOutput").innerHTML = objectText;
+
+        // Printing array values using index
+        let arrayText = "Favourite Colours:<br>";
+        for (let i = 0; i < favColours.length; i++) {
+            arrayText += "Index " + i + ": " + favColours[i] + "<br>";
+        }
+        document.getElementById("arrayOutput").innerHTML = arrayText;
+
+        // Performing array methods
+        favColours.push("Green");   // add new colour
+        favColours.pop();           // remove last colour
+        favColours.shift();         // remove first colour
+        favColours.unshift("Red");  // add at beginning
+
+        document.getElementById("arrayMethods").innerHTML =
+            "After applying array methods: " + favColours.join(", ");
+    </script>
+
+</body>
+</html>
